@@ -1,8 +1,8 @@
 <h1 align="center"><img src="docs/cadflow.png" width="64" alt="CADFlow capybara"> CADFlow</h1>
 <p align="center"><strong>Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows</strong></p>
 <p align="center">
-  <a href="https://cadflowbench.github.io/CADFlow.github.io/">Project Page</a> &nbsp;·&nbsp;
-  <a href="docs/paper.md">Paper</a> &nbsp;·&nbsp;
+  <a href="https://wangyuchi369.github.io/">Project Page</a> &nbsp;·&nbsp;
+  Paper &nbsp;·&nbsp;
   <a href="https://huggingface.co/datasets/YuchiWang/CADFlow_Bench">Benchmark</a> &nbsp;·&nbsp;
   <a href="#download-the-benchmark">Download</a> &nbsp;·&nbsp;
   <a href="#evaluate-your-model">Evaluate your model</a> &nbsp;·&nbsp;
