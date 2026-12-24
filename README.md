@@ -1,4 +1,4 @@
-<h1 align="center"><img src="docs/capybara.svg" width="42" height="34" alt="Capybara"> CADFlow</h1>
+<h1 align="center"><img src="docs/cadflow.png" width="64" alt="CADFlow capybara"> CADFlow</h1>
 <p align="center"><strong>Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows</strong></p>
 <p align="center">
   <a href="https://cadflowbench.github.io/CADFlow.github.io/">Project Page</a> &nbsp;·&nbsp;
