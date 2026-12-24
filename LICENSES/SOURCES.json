@@ -1,0 +1,107 @@
+[
+  {
+    "file": "LICENSES/Harbor-0.23.0-LICENSE.txt",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source_url": "https://pypi.org/project/harbor/0.23.0/",
+    "checked_date": "2026-11-25",
+    "scope": "Optional runner; wheel/source not bundled"
+  },
+  {
+    "file": "LICENSES/FreeCAD-LICENSE.txt",
+    "sha256": "7ffe1954587c77dfba1cf8eb9b2ea743671fa6e63f9e7a2f258119d42e14eefe",
+    "source_url": "https://github.com/FreeCAD/FreeCAD/raw/refs/heads/main/LICENSE",
+    "checked_date": "2026-11-25",
+    "scope": "Downloaded by container recipe; license snapshot does not identify installed package version"
+  },
+  {
+    "file": "LICENSES/KiCad-9.0.0-LICENSE.txt",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "source_url": "https://github.com/KiCad/kicad-source-mirror/raw/refs/tags/9.0.0/LICENSE",
+    "checked_date": "2026-11-25",
+    "scope": "Reference upstream release; actual PPA version resolved at build"
+  },
+  {
+    "file": "LICENSES/KiCad-9.0.0-LICENSE-README.txt",
+    "sha256": "38356640db3cc901705ed528fac4e8f1a74bb9392c23067736c89069db9ba5b8",
+    "source_url": "https://github.com/KiCad/kicad-source-mirror/raw/refs/tags/9.0.0/LICENSE.README",
+    "checked_date": "2026-11-25",
+    "scope": "Overview of bundled KiCad components; their source is not bundled here"
+  },
+  {
+    "file": "LICENSES/KiCad-symbols-LICENSE.md",
+    "sha256": "285b027a721577d0bc0198f36e948c6c282ddaa4b58fef8ed826749576eb0aef",
+    "source_url": "https://github.com/KiCad/kicad-symbols/raw/refs/heads/master/LICENSE.md",
+    "checked_date": "2026-11-25",
+    "scope": "Standard library installed by container; distinct from supplied Bench library"
+  },
+  {
+    "file": "LICENSES/KiCad-footprints-LICENSE.md",
+    "sha256": "285b027a721577d0bc0198f36e948c6c282ddaa4b58fef8ed826749576eb0aef",
+    "source_url": "https://github.com/KiCad/kicad-footprints/raw/refs/heads/master/LICENSE.md",
+    "checked_date": "2026-11-25",
+    "scope": "Standard library installed by container; distinct from supplied Bench library"
+  },
+  {
+    "file": "LICENSES/CC-BY-SA-4.0.txt",
+    "sha256": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "source_url": "https://github.com/spdx/license-list-data/raw/refs/heads/main/text/CC-BY-SA-4.0.txt",
+    "checked_date": "2026-11-25",
+    "scope": "Full legal text accompanying KiCad library exception"
+  },
+  {
+    "file": "LICENSES/Node-v22.17.0-LICENSE.txt",
+    "sha256": "1ae62e2015784ba438db7b04ebd33f3c4ff3efdb824c111c4ececd99945fd52d",
+    "source_url": "https://github.com/nodejs/node/raw/refs/tags/v22.17.0/LICENSE",
+    "checked_date": "2026-11-25",
+    "scope": "Downloaded by container recipe; upstream notice bundle retained in full"
+  },
+  {
+    "file": "LICENSES/Codex-0.147.0-LICENSE.txt",
+    "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc",
+    "source_url": "https://github.com/openai/codex/raw/refs/tags/rust-v0.147.0/LICENSE",
+    "checked_date": "2026-11-25",
+    "scope": "Optional external agent; service terms are separate"
+  },
+  {
+    "file": "LICENSES/Codex-0.147.0-NOTICE.txt",
+    "sha256": "9d71575ecfd9a843fc1677b0efb08053c6ba9fd686a0de1a6f5382fd3c220915",
+    "source_url": "https://github.com/openai/codex/raw/refs/tags/rust-v0.147.0/NOTICE",
+    "checked_date": "2026-11-25",
+    "scope": "Preserved upstream NOTICE"
+  },
+  {
+    "file": "LICENSES/Claude-Code-LICENSE.md",
+    "sha256": "728158fd1037143fad6907e8fa34804177e598b7326519503fe83cafdef849e6",
+    "source_url": "https://github.com/anthropics/claude-code/raw/refs/heads/main/LICENSE.md",
+    "checked_date": "2026-11-25",
+    "scope": "Optional external agent; not open-source and not bundled"
+  },
+  {
+    "file": "LICENSES/CC-BY-4.0.txt",
+    "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+    "source_url": "https://github.com/spdx/license-list-data/raw/refs/heads/main/text/CC-BY-4.0.txt",
+    "checked_date": "2026-11-25",
+    "scope": "CADFlow research figures reproduced in the documentation"
+  },
+  {
+    "file": "LICENSES/Micromamba-LICENSE.txt",
+    "sha256": "41fd98a468e39d319911bd94f4e65d6ad6a7ea66559dd5aa4112f138ff9b629a",
+    "source_url": "https://conda.anaconda.org/conda-forge/linux-64/micromamba-2.10.0-1.tar.bz2",
+    "checked_date": "2026-12-24",
+    "scope": "Build tool for the FreeCAD environment"
+  },
+  {
+    "file": "LICENSES/poppler-utils-LICENSE.txt",
+    "sha256": "7c9cc1f1e62daf6b96a14351cc0515510928103e1c52c527c2aebe2959119504",
+    "source_url": "https://packages.ubuntu.com/noble/poppler-utils",
+    "checked_date": "2026-12-24",
+    "scope": "Rasterizing exported views for image inspection"
+  },
+  {
+    "file": "LICENSES/librsvg2-bin-LICENSE.txt",
+    "sha256": "26309ef69a33f56d6ebcf19da8951acbcadbe36e84d05b3258d00bf35475aa71",
+    "source_url": "https://packages.ubuntu.com/noble/librsvg2-bin",
+    "checked_date": "2026-12-24",
+    "scope": "Rasterizing exported views for image inspection"
+  }
+]

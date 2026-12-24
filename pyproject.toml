@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cadflow-benchmark"
+version = "1.0.0"
+description = "Native CAD engineering workflow benchmark and evidence-based evaluation"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+harbor = ["harbor==0.23.0"]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+cadflow = "cadflow.cli:main"
+cadflow-native = "cadflow.native:main"
+
+[tool.setuptools.packages.find]
+include = ["cadflow*"]
+
+[tool.setuptools.package-data]
+cadflow = ["templates/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "THIRD_PARTY_SOFTWARE.json", "LICENSES/*.txt", "LICENSES/*.md", "LICENSES/*.json"]

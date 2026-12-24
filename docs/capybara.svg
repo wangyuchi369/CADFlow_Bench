@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 48" role="img" aria-label="Capybara">
+<g stroke="#65432c" stroke-width="2.3" stroke-linejoin="round">
+<path fill="#a97850" d="M6 29C4 19 12 12 25 12h10l6-5 5 2 1 5 8 1 5 5v9l-9 4-5 1-2 8h-7l-1-8H22l-3 8h-7l1-10z"/>
+<path fill="#c4986c" d="M40 15c-4-5-1-9 3-8 4 1 5 5 3 8"/>
+<path fill="#c4986c" d="M48 18h8l4 3v7l-9 3-5-4z"/>
+</g><circle cx="46" cy="19" r="2.1" fill="#30231b"/><circle cx="57" cy="22" r="1.7" fill="#65432c"/>
+</svg>

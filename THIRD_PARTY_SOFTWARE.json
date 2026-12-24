@@ -1,0 +1,103 @@
+{
+  "scope": "Direct dependencies and agent runners for CADFlow.",
+  "components": [
+    {
+      "name": "Harbor 0.23.0",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/Harbor-0.23.0-LICENSE.txt",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Optional runner; wheel/source not bundled"
+    },
+    {
+      "name": "FreeCAD",
+      "license": "LGPL-2.1 root text",
+      "license_file": "LICENSES/FreeCAD-LICENSE.txt",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Native modeling and inspection in the evaluation image"
+    },
+    {
+      "name": "KiCad 9.0.0",
+      "license": "GPL-3.0-or-later and component-specific terms",
+      "license_file": "LICENSES/KiCad-9.0.0-LICENSE.txt",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Reference upstream release; actual PPA version resolved at build"
+    },
+    {
+      "name": "KiCad licensing overview",
+      "license": "Component-specific",
+      "license_file": "LICENSES/KiCad-9.0.0-LICENSE-README.txt",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Licenses of KiCad components"
+    },
+    {
+      "name": "KiCad symbols",
+      "license": "CC-BY-SA-4.0 with KiCad design exception",
+      "license_file": "LICENSES/KiCad-symbols-LICENSE.md",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Standard library installed by container; distinct from supplied Bench library"
+    },
+    {
+      "name": "KiCad footprints",
+      "license": "CC-BY-SA-4.0 with KiCad design exception",
+      "license_file": "LICENSES/KiCad-footprints-LICENSE.md",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Standard library installed by container; distinct from supplied Bench library"
+    },
+    {
+      "name": "CC BY-SA 4.0",
+      "license": "CC-BY-SA-4.0",
+      "license_file": "LICENSES/CC-BY-SA-4.0.txt",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Full legal text accompanying KiCad library exception"
+    },
+    {
+      "name": "Node.js 22.17.0",
+      "license": "MIT and included third-party notices",
+      "license_file": "LICENSES/Node-v22.17.0-LICENSE.txt",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Downloaded by container recipe; upstream notice bundle retained in full"
+    },
+    {
+      "name": "Codex 0.147.0",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/Codex-0.147.0-LICENSE.txt",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Optional external agent; service terms are separate"
+    },
+    {
+      "name": "Codex NOTICE",
+      "license": "Apache-2.0 / included attribution",
+      "license_file": "LICENSES/Codex-0.147.0-NOTICE.txt",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Preserved upstream NOTICE"
+    },
+    {
+      "name": "Claude Code",
+      "license": "Proprietary commercial terms",
+      "license_file": "LICENSES/Claude-Code-LICENSE.md",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Optional external agent; not open-source and not bundled"
+    },
+    {
+      "name": "Micromamba 2.10.0",
+      "license": "BSD-3-Clause",
+      "license_file": "LICENSES/Micromamba-LICENSE.txt",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Build tool for the FreeCAD environment"
+    },
+    {
+      "name": "poppler-utils",
+      "license": "GPL-2 or GPL-3 and component-specific terms",
+      "license_file": "LICENSES/poppler-utils-LICENSE.txt",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Rasterizing exported views for image inspection"
+    },
+    {
+      "name": "librsvg2-bin",
+      "license": "LGPL-2.0-or-later and component-specific terms",
+      "license_file": "LICENSES/librsvg2-bin-LICENSE.txt",
+      "distribution": "external_dependency_not_bundled",
+      "scope": "Rasterizing exported views for image inspection"
+    }
+  ]
+}

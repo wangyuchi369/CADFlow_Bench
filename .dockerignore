@@ -1,0 +1,6 @@
+*
+!cadflow/
+!cadflow/**
+!Dockerfile
+**/__pycache__
+**/*.pyc
