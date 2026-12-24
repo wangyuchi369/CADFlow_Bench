@@ -1,4 +1,5 @@
-<h1 align="center"><img src="docs/cadflow.png" width="64" alt="CADFlow capybara"> CADFlow</h1>
+<p align="center"><img src="docs/cadflow.png" width="80" alt="CADFlow capybara"></p>
+<h1 align="center">CADFlow</h1>
 <p align="center"><strong>Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows</strong></p>
 <p align="center">
   <a href="https://wangyuchi369.github.io/">Project Page</a> &nbsp;·&nbsp;
