@@ -1,6 +1,6 @@
 # CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows
 
-[arXiv](https://arxiv.org/abs/2612.41332) · [Project Page](https://cadflowbench.github.io/) · [GitHub](../README.md) · [Hugging Face](https://huggingface.co/datasets/YuchiWang/CADFlow_Bench) · [Download benchmark](../README.md#download-the-benchmark) · [Evaluate your model](../README.md#evaluate-your-model)
+[Paper](https://arxiv.org/abs/2612.41332) · [Project Page](https://cadflowbench.github.io/) · [GitHub](../README.md) · [Hugging Face](https://huggingface.co/datasets/YuchiWang/CADFlow_Bench) · [Download benchmark](../README.md#download-the-benchmark) · [Evaluate your model](../README.md#evaluate-your-model)
 
 ## Abstract
 
