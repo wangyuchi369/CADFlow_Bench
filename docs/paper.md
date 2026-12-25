@@ -1,6 +1,6 @@
 # CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows
 
-[Project Page](index.md) · [GitHub](../README.md) · [Hugging Face](https://huggingface.co/datasets/YuchiWang/CADFlow_Bench) · [Download benchmark](../README.md#download-the-benchmark) · [Evaluate your model](../README.md#evaluate-your-model)
+[arXiv](https://arxiv.org/abs/2612.41332) · [Project Page](https://cadflowbench.github.io/) · [GitHub](../README.md) · [Hugging Face](https://huggingface.co/datasets/YuchiWang/CADFlow_Bench) · [Download benchmark](../README.md#download-the-benchmark) · [Evaluate your model](../README.md#evaluate-your-model)
 
 ## Abstract
 
@@ -13,3 +13,17 @@ Multimodal large language models are increasingly deployed as agents for profess
 ## Evaluation protocol
 
 The study compares twelve models. To interpret the reported mean, read the [scoring protocol](../README.md#scoring) alongside the counts of positive, zero and missing results.
+
+## Citation
+
+```bibtex
+@misc{wang2026cadflowevaluatingmultimodalagents,
+      title={CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows}, 
+      author={Yuchi Wang and Xinyu Fang and Rongyao Fang and Tiancheng Gu and Weihao Yu and Xilin Wei and Yizhou Wang and Dayiheng Liu and Hongsheng Li and Shuai Bai},
+      year={2026},
+      eprint={2612.41332},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.41332}, 
+}
+```
