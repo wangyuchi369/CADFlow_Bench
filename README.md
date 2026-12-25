@@ -3,7 +3,7 @@
 <p align="center"><strong>Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows</strong></p>
 <p align="center">
   <a href="https://cadflowbench.github.io/">Project Page</a> &nbsp;·&nbsp;
-  Paper &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2612.41332">arXiv</a> &nbsp;·&nbsp;
   <a href="https://huggingface.co/datasets/YuchiWang/CADFlow_Bench">Benchmark</a> &nbsp;·&nbsp;
   <a href="#download-the-benchmark">Download</a> &nbsp;·&nbsp;
   <a href="#evaluate-your-model">Evaluate your model</a> &nbsp;·&nbsp;
@@ -133,10 +133,14 @@ In `summary.json`, report `positive_mean` together with `zero_included_mean` and
 If you use CADFlow in your research, please cite our paper:
 
 ```bibtex
-@misc{cadflow,
-  title = {{CADFlow}: Evaluating Multimodal Agents on Productivity Tasks
-           via Professional {CAD} Workflows},
-  note  = {Manuscript}
+@misc{wang2026cadflowevaluatingmultimodalagents,
+      title={CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows}, 
+      author={Yuchi Wang and Xinyu Fang and Rongyao Fang and Tiancheng Gu and Weihao Yu and Xilin Wei and Yizhou Wang and Dayiheng Liu and Hongsheng Li and Shuai Bai},
+      year={2026},
+      eprint={2612.41332},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.41332}, 
 }
 ```
 
